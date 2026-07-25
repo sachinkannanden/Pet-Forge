@@ -1,0 +1,6 @@
+{
+  "name": "PetForge",
+  "description": "Desktop companion generator where users customize cat traits, preview animated sprite behaviors, and download ready-to-run desktop pet packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

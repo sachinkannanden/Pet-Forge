@@ -1,0 +1,77 @@
+{
+  "spriteSheet": "cat-orange.png",
+  "frameSize": {
+    "width": 64,
+    "height": 64
+  },
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 4,
+      "fps": 4,
+      "loop": true
+    },
+    "walk": {
+      "row": 1,
+      "frames": 6,
+      "fps": 8,
+      "loop": true
+    },
+    "sit": {
+      "row": 2,
+      "frames": 3,
+      "fps": 3,
+      "loop": false
+    },
+    "sleep": {
+      "row": 3,
+      "frames": 2,
+      "fps": 1,
+      "loop": true
+    },
+    "stretch": {
+      "row": 4,
+      "frames": 5,
+      "fps": 6,
+      "loop": false
+    },
+    "poke_reaction": {
+      "row": 5,
+      "frames": 4,
+      "fps": 12,
+      "loop": false
+    }
+  },
+  "idleBehavior": {
+    "defaultState": "idle",
+    "transitions": [
+      {
+        "to": "sit",
+        "weight": 3
+      },
+      {
+        "to": "sleep",
+        "weight": 13
+      },
+      {
+        "to": "stretch",
+        "weight": 2
+      },
+      {
+        "to": "walk",
+        "weight": 2
+      }
+    ],
+    "minSecondsBetweenTransitions": 8,
+    "maxSecondsBetweenTransitions": 30
+  },
+  "interactions": {
+    "click": {
+      "playAnimation": "poke_reaction",
+      "thenReturnTo": "idle"
+    },
+    "drag": {
+      "behavior": "followCursor"
+    }
+  }
+}

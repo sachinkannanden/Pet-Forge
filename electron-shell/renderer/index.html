@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>PetForge Companion</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: transparent;
+      overflow: hidden;
+      user-select: none;
+      -webkit-app-region: drag; /* whole window is draggable — "drag to move" */
+    }
+    #pet-canvas {
+      display: block;
+      image-rendering: pixelated;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="pet-canvas"></canvas>
+  <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "name": "petforge-desktop-companion",
+  "version": "1.0.0",
+  "description": "PetForge desktop companion runtime shell — reads assets/sprite-sheet.png and assets/animation-config.json and drives the on-screen pet.",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win",
+    "dist:mac": "electron-builder --mac"
+  },
+  "devDependencies": {
+    "electron": "^43.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.petforge.companion",
+    "productName": "PetForge Companion",
+    "files": [
+      "main.js",
+      "renderer/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "mac": {
+      "target": "dmg",
+      "category": "public.app-category.entertainment"
+    }
+  }
+}

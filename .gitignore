@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+electron-shell/node_modules/
+
+# Build output
+build/
+dist/
+electron-shell/dist/
+server.cjs
+server.cjs.map
+
+# Runtime-generated packages (server writes these on every /api/generate-pet call —
+# never something to commit)
+generated-pets/
+
+# Env files (keep the example, ignore anything with real credentials)
+.env*
+!.env.example
+
+# Editor/OS cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+coverage/
